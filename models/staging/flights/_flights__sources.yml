@@ -51,3 +51,7 @@ sources:
               period: day
             filter: current_timestamp::date - book_date::date < 10000
         loaded_at_field: book_date::timestamp
+
+      - name: flights
+        description: Перелеты
+        
