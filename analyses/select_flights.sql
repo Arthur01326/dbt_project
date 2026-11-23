@@ -1,7 +1,7 @@
 select
     *
 from 
-   {{ source('demo_src', 'flights') }} 
+   {{ ref('fct_flights') }} 
 
 
 --MJZ

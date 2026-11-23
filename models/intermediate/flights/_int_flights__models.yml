@@ -10,7 +10,7 @@ models:
     config:
       contract: {enforced: true} #указание контракта для работы constraints
     meta: #метаинформация попадет в доки
-      owner: "email@gmail.com"
+      owner: "yml_file_owner@gmail.com"
       contact_tg: user123
       status: in_dev
 
@@ -33,4 +33,8 @@ models:
           owner: user123
         quote: true #обромление наз. колонки в ковычки в запросе(если на русском или спец сим.)
         
-
+  - name: fct_flights
+    description: Перелеты
+    docs:
+      show: true #показывать в документации
+      node_color: blue #цвет в ланейджи
